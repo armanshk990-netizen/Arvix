@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+openai
+python-dotenv
+reportlab
+python-docx
+pypdf
+httpx

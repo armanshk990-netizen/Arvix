@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local database and runtime-generated content
+*.db
+*.sqlite
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+generated_files/*
+!generated_files/.gitkeep
+
+# Local tools, OS files and editor state
+tools/
+*.lnk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
