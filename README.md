@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arvix — Multi-Agent AI App
 
 Arvix is a local multi-agent AI application with a FastAPI backend and a browser-based interface built with HTML, CSS and JavaScript. It connects to an OpenAI-compatible FreeLLMAPI gateway and uses the unified API key configured on your own computer.
@@ -134,3 +135,7 @@ Choose **Image** or **Video** mode beside the prompt box. The default model IDs 
 Conversation history, projects, settings and the knowledge index are stored in the local `arvix.db` SQLite database, created automatically when Arvix starts. Uploaded/generated runtime files are kept in the local `uploads/` and `generated_files/` folders. These local data files are intentionally not included in the Git repository.
 
 **Never commit your `.env` file, API keys, local database, private uploads or generated media.** Each person using the public source repository should create their own `.env` and provide their own FreeLLMAPI key.
+=======
+# Arvix
+A multi-agent AI assistant powered by multiple LLM providers.
+>>>>>>> origin/main
